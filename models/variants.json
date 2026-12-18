@@ -1,0 +1,102 @@
+{
+  "description": "Four model configurations, each with three transition probability matrix variants.",
+  "release_tag": "matrix-variants-v1.0.0",
+  "matrices": [
+    {
+      "scenario": "S1",
+      "variant": "n10",
+      "dt": 0.1,
+      "sha256": "6bc6cdc43d5337bc08c29f5b6ee1f4d4715914537c305676a658b0e32ab98696",
+      "file": "models/01_pedals_parking_selector.mat",
+      "bytes": 2995808
+    },
+    {
+      "scenario": "S1",
+      "variant": "n1",
+      "dt": 0.1,
+      "sha256": "7c377565aa91bdadb131d439a05b34e27ff6d9c98edccf95ad9d263799ae3429",
+      "url": "https://github.com/ildarito/Markov-Chain-Driver/releases/download/matrix-variants-v1.0.0/S1_n1.mat",
+      "bytes": 6242671
+    },
+    {
+      "scenario": "S1",
+      "variant": "n1_donor",
+      "dt": 0.1,
+      "sha256": "d52510d816b45a9c2b31361a1cecf4cc2266e9a38a1304716c0a91e2c9dfb3b4",
+      "url": "https://github.com/ildarito/Markov-Chain-Driver/releases/download/matrix-variants-v1.0.0/S1_n1_donor.mat",
+      "bytes": 5122961
+    },
+    {
+      "scenario": "S2",
+      "variant": "n5",
+      "dt": 0.01,
+      "sha256": "08d1ad11b03fc863a0adf66f592d83de99b9df49e343365220dcb2de1ca56f6b",
+      "file": "models/02_pedals_parking_selector_doors.mat",
+      "bytes": 4292208
+    },
+    {
+      "scenario": "S2",
+      "variant": "n1",
+      "dt": 0.01,
+      "sha256": "9a35de67ac5344b77bfa64c3101672588885af7aa85df99eac0a4825d9a7ec45",
+      "url": "https://github.com/ildarito/Markov-Chain-Driver/releases/download/matrix-variants-v1.0.0/S2_n1.mat",
+      "bytes": 6518444
+    },
+    {
+      "scenario": "S2",
+      "variant": "n1_donor",
+      "dt": 0.01,
+      "sha256": "8c464780d5c52c4d63c9586e8227cd672738633b27b08cbd4ad49f91a71e9aa2",
+      "url": "https://github.com/ildarito/Markov-Chain-Driver/releases/download/matrix-variants-v1.0.0/S2_n1_donor.mat",
+      "bytes": 5529918
+    },
+    {
+      "scenario": "S3",
+      "variant": "n5",
+      "dt": 0.01,
+      "sha256": "3c359779d900add5ec7b7c61886da3b78a8139a350420a0f6fec36b50fcea91b",
+      "file": "models/03_pedals_parking_selector_steering_doors.mat",
+      "bytes": 32386094
+    },
+    {
+      "scenario": "S3",
+      "variant": "n1",
+      "dt": 0.01,
+      "sha256": "d06cdf8a477299601e09b2bc981d941b1124092cbc4fb8d622233697c6f6513b",
+      "url": "https://github.com/ildarito/Markov-Chain-Driver/releases/download/matrix-variants-v1.0.0/S3_n1.mat",
+      "bytes": 84507810
+    },
+    {
+      "scenario": "S3",
+      "variant": "n1_donor",
+      "dt": 0.01,
+      "sha256": "60ed65dd5d7afe0174196d1288303640865a829d9e3755de30a990f79f9eadb1",
+      "url": "https://github.com/ildarito/Markov-Chain-Driver/releases/download/matrix-variants-v1.0.0/S3_n1_donor.mat",
+      "bytes": 84004285
+    },
+    {
+      "scenario": "S4",
+      "variant": "n5",
+      "dt": 0.01,
+      "sha256": "d8d951208fd6a2f427d9379708f40a5178fac10fdd7f163d808552343da16c15",
+      "file": "models/04_pedals_parking_selector_steering_doors_directions.mat",
+      "bytes": 77380055
+    },
+    {
+      "scenario": "S4",
+      "variant": "n1",
+      "dt": 0.01,
+      "sha256": "273ca9ee6c9c52cdafbcd6a4ffaac62fa1ce28803f772a42f3b03aacb26e7a91",
+      "url": "https://github.com/ildarito/Markov-Chain-Driver/releases/download/matrix-variants-v1.0.0/S4_n1.mat",
+      "bytes": 251751345
+    },
+    {
+      "scenario": "S4",
+      "variant": "n1_donor",
+      "dt": 0.01,
+      "sha256": "1f126fa394b6390e61eca507c8529d669707966aa782f8c72f151c938c233b55",
+      "url": "https://github.com/ildarito/Markov-Chain-Driver/releases/download/matrix-variants-v1.0.0/S4_n1_donor.mat",
+      "bytes": 273385626
+    }
+  ]
+}
